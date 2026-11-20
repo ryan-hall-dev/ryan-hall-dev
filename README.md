@@ -11,7 +11,7 @@ I build and ship software products end to end — from the first sketch to the A
 | **[Pickleball Social](https://github.com/ryan-hall-dev/pickleball)** | Court-rotation and QR check-in app running a live club pilot. A deterministic scheduling engine keeps games fair; tested with unit, property, end-to-end and database tests. | Next.js · TypeScript · Supabase · Playwright |
 | **[PDF Study Reader](https://github.com/ryan-hall-dev/pdf-study-reader)** | macOS app that reads PDFs aloud with a local neural voice — click a word to start, sentence highlighting, resume where you stopped. Built for my own studies. | Python · Piper TTS · PDF.js |
 | **DailySpend** | iOS daily-allowance spending tracker on the App Store. Logs Apple Pay taps automatically, turns a monthly budget into a daily amount, and syncs through iCloud with no backend. | Swift · SwiftUI · SwiftData · CloudKit |
-| **MagApp** | White-label, offline-first digital in-flight magazine for airlines, live with its first airline customer. I built the frontend: per-airline theming, offline reading, ads and analytics. | Next.js PWA · IndexedDB · Service workers |
+| **MagApp** | White-label, offline-first digital in-flight magazine for airlines, currently in the demo stage. I built the frontend: per-airline theming, offline reading, ads and analytics. | Next.js PWA · IndexedDB · Service workers |
 | **AlgoSystems** | Automated trading-signal service. Backtested strategies run unattended: TradingView alerts → Node.js on a VPS → broker API → Telegram, with token refresh, retries and idempotency guards. | Node.js · Webhooks · REST APIs |
 
 *DailySpend, MagApp and AlgoSystems are commercial, so their code is private — happy to walk through them in an interview.*
@@ -31,6 +31,6 @@ I build and ship software products end to end — from the first sketch to the A
 
 ## Get in touch
 
-<!-- Add your links: -->
-<!-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile) · ✉️ your.email@example.com -->
-Open to roles in technical support, product and software development — remote or in Ho Chi Minh City.
+✉️ [ryan799@gmail.com](mailto:ryan799@gmail.com)
+
+Open to roles in technical support, product and software development — remote, APAC time zone.
