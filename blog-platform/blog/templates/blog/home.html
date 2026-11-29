@@ -1,0 +1,38 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{% static 'blog/site.css' %}">
+  <title>Blog Platform</title>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{% static 'blog/site.css' %}">
+<body>
+  <main>
+    {% if user.is_authenticated %}
+  <p>Signed in as {{ user.username }}</p>
+  <p><a href="{% url 'post_create' %}">New post</a></p>
+  <form method="post" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit">Log out</button>
+  </form>
+{% else %}
+  <p>
+    <a href="{% url 'login' %}">Log in</a>
+    <a href="{% url 'signup' %}">Create an account</a>
+  </p>
+{% endif %}
+    <h1>Recent posts</h1>
+{% for post in posts %}
+  <article>
+    <h2><a href="{% url 'post_detail' post.id %}">{{ post.title }}</a></h2>
+    <p>{{ post.excerpt }}</p>
+  </article>
+{% empty %}
+  <p>No posts yet.</p>
+{% endfor %}
+  </main>
+</body>
+</html>

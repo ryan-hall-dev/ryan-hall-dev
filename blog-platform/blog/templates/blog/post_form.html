@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% if editing %}Edit post{% else %}New post{% endif %} | Blog Platform</title>
+</head>
+<body>
+  <main>
+    <h1>{% if editing %}Edit post{% else %}New post{% endif %}</h1>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">{% if editing %}Save changes{% else %}Publish{% endif %}</button>
+    </form>
+    <p>
+  <a href="{% url 'post_edit' post.id %}">Edit</a>
+  <a href="{% url 'post_delete' post.id %}">Delete</a>
+</p>
+  </main>
+</body>
+</html>

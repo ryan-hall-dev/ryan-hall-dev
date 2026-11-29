@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Delete post | Blog Platform</title>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{% static 'blog/site.css' %}">
+<body>
+  <main>
+    <h1>Delete post</h1>
+    <p>Are you sure you want to delete “{{ post.title }}”?</p>
+    <form method="post">
+      {% csrf_token %}
+      <button type="submit">Delete post</button>
+    </form>
+    <p><a href="{% url 'post_detail' post.id %}">Cancel</a></p>
+  </main>
+</body>
+</html>

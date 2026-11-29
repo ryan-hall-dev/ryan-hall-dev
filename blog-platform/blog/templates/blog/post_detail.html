@@ -1,0 +1,26 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{% static 'blog/site.css' %}">
+  <title>{{ post.title }} | Blog Platform</title>
+</head>
+<body>
+  <main>
+    <p><a href="{% url 'homepage' %}">Back to recent posts</a></p>
+    <article>
+      <h1>{{ post.title }}</h1>
+      <p>By {{ post.author.username }} · {{ post.created_at|date:"j F Y" }}</p>
+      {% if user.is_authenticated and user.pk == post.author_id %}
+<p>
+  <a href="{% url 'post_edit' post.id %}">Edit</a>
+  <a href="{% url 'post_delete' post.id %}">Delete</a>
+</p>
+{% endif %}
+      {{ post.body|linebreaks }}
+    </article>
+  </main>
+</body>
+</html>
