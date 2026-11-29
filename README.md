@@ -13,7 +13,7 @@ I build and ship software products end to end — from the first sketch to the A
 | **DailySpend** | iOS daily-allowance spending tracker on the App Store. Logs Apple Pay taps automatically, turns a monthly budget into a daily amount, and syncs through iCloud with no backend. | Swift · SwiftUI · SwiftData · CloudKit |
 | **MagApp** | White-label, offline-first digital in-flight magazine for airlines, currently in the demo stage. I built the frontend: per-airline theming, offline reading, ads and analytics. | Next.js PWA · IndexedDB · Service workers |
 | **AlgoSystems** | Automated trading-signal service. Backtested strategies run unattended: TradingView alerts → Node.js on a VPS → broker API → Telegram, with token refresh, retries and idempotency guards. | Node.js · Webhooks · REST APIs |
-| [Blog Platform](./blog-platform/) | A Django blog I built with user accounts, SQLite, and author-only editing and deletion.|
+| [Blog Platform](./blog-platform/) | A Django blog I built with user accounts.| SQLite, and author-only editing and deletion.|
 
 *DailySpend, MagApp and AlgoSystems are commercial, so their code is private — happy to walk through them in an interview.*
 
